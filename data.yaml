@@ -1,0 +1,26 @@
+# ============================================================
+# Bangladeshi Taka Note Detection - YOLOv8 Dataset Config
+# ============================================================
+
+# Dataset root directory (update this path as needed)
+path: ./dataset
+
+# Relative paths to train/val/test splits
+train: train/images
+val:   valid/images
+test:  test/images
+
+# Number of classes
+nc: 9
+
+# Class names (ordered by class ID)
+names:
+  0: taka_2
+  1: taka_5
+  2: taka_10
+  3: taka_20
+  4: taka_50
+  5: taka_100
+  6: taka_200
+  7: taka_500
+  8: taka_1000
